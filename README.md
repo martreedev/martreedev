@@ -37,7 +37,7 @@ Experience leading development, scaling systems, and shipping products used by t
 - Stack: React Native, TypeScript, Deno, PostgreSQL
 
 ### Celeb-Voice — AI SaaS Platform
-- Scaled to 7,000+ users and $70K+ monthly revenue
+- Scaled to 7,000+ users
 - Built full-stack architecture with Node.js and PostgreSQL → Later refactored to Next.js
 - Integrated AI APIs (OpenAI, ElevenLabs)
 - Led development and product delivery
