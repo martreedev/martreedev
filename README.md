@@ -1,80 +1,57 @@
 <div align="center">
-  <h1> Hey There, My Name is Mariusz! 👋 </h1>
 
+# Mar Tree
 
-<a href="https://martreedev.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/mariusz-c-trzeciak/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:mariusztweb@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="oppy.gif" alt="Oppy" width="274" />
+
+<a target="_blank" href="https://martreedev.github.io/">
+  <img src="https://img.shields.io/badge/website-martreedev.github.io-1a1a1a?style=flat-square&logo=githubpages&logoColor=white" alt="website"/>
 </a>
 
-  
-  ## [Check Out my Resume Here](https://drive.google.com/file/d/18fFH6x2gVTqWlNZCsKL2510e3eNI-vGO/view?usp=drive_link)
+<!-- channel badges go here once the handles exist:
 
-![banner image](https://raw.githubusercontent.com/martreedev/martreedev/main/github_banner_optimized.png)
+<a href="https://www.tiktok.com/@HANDLE">
+  <img src="https://img.shields.io/badge/tiktok-@HANDLE-1a1a1a?style=flat-square&logo=tiktok&logoColor=white" alt="tiktok"/>
+</a>
+<a href="https://www.youtube.com/@HANDLE">
+  <img src="https://img.shields.io/badge/youtube-@HANDLE-7a1f1f?style=flat-square&logo=youtube&logoColor=white" alt="youtube"/>
+</a>
+
+-->
 
 </div>
 
 ---
 
-## About
+> This is where I keep stuff
 
-Full-stack engineer focused on building production-grade applications from the ground up.  
-Experience leading development, scaling systems, and shipping products used by thousands of users.
+I mostly build things when I'm not trying to learn about arguments for and against God, I sometimes also record videos on the same material
 
----
+## My Website
 
-## Experience
+[martreedev.github.io](https://martreedev.github.io/) is my content hub, kind of like a free Substack. It's where I publish:
 
-### Ploutos — Fintech Mobile App
-- Built real-time messaging and financial sentiment system
-- Implemented AI-powered assistant for in-app intelligence
-- Integrated Stripe subscriptions and affiliate systems
-- Stack: React Native, TypeScript, Deno, PostgreSQL
+- Papers and long-form writeups
+- Reconstructions of arguments for and against God
+- Objections, responses, and rebuttals
+- Notes and stuffs
 
-### Celeb-Voice — AI SaaS Platform
-- Scaled to 7,000+ users
-- Built full-stack architecture with Node.js and PostgreSQL → Later refactored to Next.js
-- Integrated AI APIs (OpenAI, ElevenLabs)
-- Led development and product delivery
+## What I'm into
 
-### Vana Sites — Web Development
-- Delivered production websites for clients
-- Managed full lifecycle: design → development → deployment
+1. **Electrical engineering**:- circuits, embedded work
+2. **Software** — mods and game development, mostly. Used to do web development but AI took over
+3. **Philosophy** — with an emphasis on apologetics and counter-apologetics
+4. **3D printing** — functional prints, prototypes, and parts for the projects above
+5. **Bodybuilding** — meathead chemist
 
----
+## What's in the repos
 
-## Tech Stack
-
-**Frontend**  
-React • React Native • Next.js • TypeScript • Redux  
-
-**Backend**  
-Node.js • Deno • Express • Java • Python
-
-**Database**  
-PostgreSQL • MongoDB  
-
-**Other**  
-Docker • Stripe • REST APIs • WebSockets  
+Expect a mix rather than a theme: argument writeups and debate notes, mods and game projects, electronics work, and 3D-printable designs. The philosophy repos pair with the site, the rest is whatever I'm currently building.
 
 ---
 
-## Focus
+<div align="center">
 
-- SaaS platforms  
-- Mobile systems  
-- Website design
-- Real-time applications  
-- Scalable backend architecture  
+<sub>Want to push back on an argument? <a href="https://martreedev.github.io/">Message me on the site</a> — it's the fastest way to reach me.</sub>
 
----
-
-## Contact
-
-mariusztweb@gmail.com  
-LinkedIn: https://www.linkedin.com/in/mariusz-c-trzeciak/
+</div>
