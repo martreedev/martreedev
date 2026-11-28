@@ -1,23 +1,22 @@
 <div align="center">
 
-# Mar Tree
+<a target="_blank" href="https://martreedev.github.io/">
+  <img src="https://img.shields.io/badge/website-martreedev.github.io-1a1a1a?style=for-the-badge&logo=githubpages&logoColor=white" alt="website" height="42"/>
+</a>
+<a href="https://www.tiktok.com/@mar_tree">
+  <img src="https://img.shields.io/badge/tiktok-@HANDLE-1a1a1a?style=for-the-badge&logo=tiktok&logoColor=white" alt="tiktok" height="42"/>
+</a>
+<a href="https://www.youtube.com/@martree">
+  <img src="https://img.shields.io/badge/youtube-@HANDLE-7a1f1f?style=for-the-badge&logo=youtube&logoColor=white" alt="youtube" height="42"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
 
 <img src="oppy.gif" alt="Oppy" width="274" />
-
-<a target="_blank" href="https://martreedev.github.io/">
-  <img src="https://img.shields.io/badge/website-martreedev.github.io-1a1a1a?style=flat-square&logo=githubpages&logoColor=white" alt="website"/>
-</a>
-
-<!-- channel badges go here once the handles exist:
-
-<a href="https://www.tiktok.com/@HANDLE">
-  <img src="https://img.shields.io/badge/tiktok-@HANDLE-1a1a1a?style=flat-square&logo=tiktok&logoColor=white" alt="tiktok"/>
-</a>
-<a href="https://www.youtube.com/@HANDLE">
-  <img src="https://img.shields.io/badge/youtube-@HANDLE-7a1f1f?style=flat-square&logo=youtube&logoColor=white" alt="youtube"/>
-</a>
-
--->
 
 </div>
 
